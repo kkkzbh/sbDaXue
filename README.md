@@ -39,7 +39,7 @@
 - 提供 Windows 控制台菜单、输入输出路径选择、进度提示与耗时显示。
 - 使用 C++20 模板、Concepts、线程和互斥锁练习通用结构与交互程序组织。
 
-源码中的 `deflate` 使用课设自定义格式，与 ZIP、gzip、zlib 不互通。构建条件、算法细节和使用边界见 [哈夫曼课设 README](huffmancode/README.md)。该项目也有[独立仓库](https://github.com/kkkzbh/huffmancode)。
+源码中的 `deflate` 使用课设自定义格式，与 ZIP、gzip、zlib 不互通。构建条件、算法细节和使用边界见 [哈夫曼课设 README](huffmancode/README.md)。
 
 ### C 语言项目：客房管理、通讯录与小游戏
 
