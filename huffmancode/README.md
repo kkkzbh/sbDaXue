@@ -198,8 +198,8 @@ flowchart LR
 在 PowerShell 中执行：
 
 ```powershell
-git clone https://github.com/kkkzbh/huffmancode.git
-cd huffmancode
+git clone https://github.com/kkkzbh/sbDaXue.git
+cd sbDaXue/huffmancode
 cmake -S . -B build -G "Visual Studio 17 2022" -A x64 -DCMAKE_CXX_FLAGS="/utf-8"
 cmake --build build --config Release
 .\build\Release\huffmancode.exe
